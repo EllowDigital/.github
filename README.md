@@ -1,37 +1,42 @@
-# EllowDigital — Organisation Standards
+<div align="center">
 
-This repository is the shared home for the **EllowDigital organisation profile** and default community-health guidance.
+# EllowDigital · Organisation Standards
 
-## What lives here
+**Shared documentation, community guidance and review workflows.**
 
-- **[Organisation profile](profile/README.md):** the public overview shown on the EllowDigital organisation page.
-- **CONTRIBUTING.md:** contribution and pull-request expectations.
-- **CODE_OF_CONDUCT.md:** collaboration standards.
-- **SECURITY.md:** private vulnerability-reporting guidance.
-- **ACCESSIBILITY.md:** accessibility expectations and reporting guidance.
-- **SUPPORT.md:** where to ask questions and request help.
-- **PULL_REQUEST_TEMPLATE.md:** a consistent review checklist.
-- **.github/ISSUE_TEMPLATE/**: reusable issue forms for repositories that do not provide their own.
+[Organisation profile](profile/README.md) · [Website](https://ellowdigital.netlify.app/) · [Repositories](https://github.com/EllowDigital?tab=repositories)
 
-## How the defaults work
+</div>
 
-GitHub can use supported community-health files from this public repository when an EllowDigital repository does not define its own equivalent. Repository-specific guidance takes precedence. Some projects have client, product, regulatory, or operational requirements, so maintainers should add or keep local instructions whenever the shared defaults are not suitable.
+---
 
-## Development and release workflow
+## Documentation index
 
-1. Create or update changes on the **dev** branch.
-2. Open a pull request from **dev** into **main**.
-3. Review the content, links, template syntax, and any effect on other repositories.
-4. Merge only after review and applicable checks pass.
+| Document | Purpose |
+| :--- | :--- |
+| [Organisation profile](profile/README.md) | Public EllowDigital overview |
+| [Contributing](CONTRIBUTING.md) | Contribution and review expectations |
+| [Code of Conduct](CODE_OF_CONDUCT.md) | Collaboration standards |
+| [Security](SECURITY.md) | Private vulnerability reporting |
+| [Accessibility](ACCESSIBILITY.md) | Accessibility expectations |
+| [Support](SUPPORT.md) | Assistance and reporting |
+| [Pull request template](PULL_REQUEST_TEMPLATE.md) | Review checklist |
+| [Issue forms](.github/ISSUE_TEMPLATE/) | Reusable reporting templates |
 
-Do not commit directly to **main** for routine changes. If a repository does not yet have a development branch, establish the branch workflow before making substantial changes.
+## Shared defaults
 
-## Licensing and reuse
+GitHub can use supported community-health files from this public repository when a project has no local equivalent. Project-specific guidance takes precedence, including client, regulatory and operational requirements.
 
-This repository's license applies to material in this repository only. It does not change the license, ownership, confidentiality obligations, or reuse permissions of any other EllowDigital project. Always read the target repository's license and respect third-party and client-owned brands, code, copy, data, and assets.
+## Workflow
 
-## Contact
+Use `dev` for routine changes to this repository, then open a pull request into `main`. Review documentation, links, templates and cross-repository impact before merging. Establish an appropriate review workflow for substantial changes in other repositories.
 
-- Website: https://ellowdigital.netlify.app/
-- Email: ellowdigitalindia@gmail.com
-- Organisation repositories: https://github.com/EllowDigital?tab=repositories
+## License
+
+See [LICENSE](LICENSE). The license applies only to this repository; it does not change ownership, confidentiality or reuse permissions for other projects and third-party/client assets.
+
+---
+
+<div align="center">
+<sub><a href="https://ellowdigital.netlify.app/">EllowDigital</a> · <a href="mailto:ellowdigitalindia@gmail.com">Contact</a></sub>
+</div>
