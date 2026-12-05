@@ -1,65 +1,63 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/fd520a2c-78b6-437f-814b-5c7bc633238c" alt="EllowDigital logo" width="112" />
-  <h1>EllowDigital</h1>
-  <p><strong>Thoughtful digital engineering for real-world work.</strong></p>
-  <p>We design, build and maintain digital experiences that help businesses and communities work better.</p>
-  <p>
-    <a href="https://ellowdigital.netlify.app/">Website</a> ·
-    <a href="https://github.com/EllowDigital?tab=repositories">Explore repositories</a> ·
-    <a href="mailto:ellowdigitalindia@gmail.com">Project enquiries</a> ·
-    <a href="https://github.com/devsarwan">Founder profile</a>
-  </p>
+
+<img src="https://github.com/user-attachments/assets/fd520a2c-78b6-437f-814b-5c7bc633238c" alt="EllowDigital logo" width="112">
+
+# EllowDigital
+
+**Thoughtful digital engineering for real-world work.**
+
+An independent digital engineering studio building practical software, responsive websites and dependable business workflows.
+
+[![Website](https://img.shields.io/badge/Website-EllowDigital-2563EB?style=for-the-badge)](https://ellowdigital.netlify.app/)
+[![Contact](https://img.shields.io/badge/Contact-Project%20Enquiries-0D9488?style=for-the-badge)](mailto:ellowdigitalindia@gmail.com)
+
+[Explore repositories](https://github.com/EllowDigital?tab=repositories) · [Founder profile](https://github.com/devsarwan)
+
 </div>
 
 ---
 
-## Who we are
-
-EllowDigital is an independent digital engineering studio focused on practical software, clear user experiences and dependable delivery. We work across public-facing websites, business applications and operational tools—with an emphasis on solving the actual problem rather than adding complexity for its own sake.
-
 ## What we build
 
-| Capability | What it can include |
-| --- | --- |
-| **Websites and web platforms** | Responsive business websites, product pages, forms, dashboards and SEO-ready foundations. |
-| **Mobile and desktop apps** | Product interfaces and tools designed around the needs of their users. |
-| **Business workflows** | Data-entry systems, document generation, reporting, automation and internal utilities. |
-| **Event technology** | Registration journeys, digital passes, QR-based check-in and operational workflows. |
-| **Integrations and ongoing care** | Database-backed features, service integrations, maintenance, performance and security improvements. |
+| Digital products | Business solutions |
+| :--- | :--- |
+| Responsive websites and web platforms | Workflow automation and operational tools |
+| Desktop and mobile applications | Dashboards, reports and document generation |
+| Event registration and visitor experiences | Data-backed integrations and ongoing maintenance |
 
-## Selected work
+## Selected public projects
 
-The projects below illustrate different kinds of work represented in our public repositories. Project scope and production features vary by repository.
+| Project | Focus |
+| :--- | :--- |
+| [TypeBlitz](https://github.com/EllowDigital/TypeBlitz) | Desktop typing speed and accuracy assessment |
+| [Vyaprix](https://github.com/EllowDigital/Vyaprix) | Desktop invoicing and business records |
+| [Study Space Pro](https://github.com/EllowDigital/StudySpace) | Offline-first academic planning |
+| [Ghatak Sports Academy India](https://github.com/EllowDigital/GSAI-IN) | Academy information and administration workflows |
+| [RGSK Technologies](https://github.com/EllowDigital/RGSK-IN) | Corporate web experience |
+| [Shivansh Tour & Travels](https://github.com/EllowDigital/ShivanshTourHub-IN) | Travel services and booking pathways |
+| [Praharsh Infrastructure](https://github.com/EllowDigital/PraharshInfrastructure-IN) | Infrastructure and supply-services website |
+| [SR³ ENT & Surgical Centre](https://github.com/EllowDigital/SR3CLINIC-IN) | Clinic information and contact experience |
+| [Tent Decor Expo UP](https://github.com/EllowDigital/tent-decor-expo-up) | Event information and visitor experience |
 
-| Project | Focus | Repository |
-| --- | --- | --- |
-| **Ghatak Sports Academy India** | Academy information and sports-management workflows | [View project](https://github.com/EllowDigital/GSAI-IN) |
-| **RGSK Technologies** | Corporate website and service presentation | [View project](https://github.com/EllowDigital/RGSK-IN) |
-| **Shivansh Tour & Travels** | Travel services and booking entry points | [View project](https://github.com/EllowDigital/ShivanshTourHub-IN) |
-| **Praharsh Infrastructure** | Infrastructure and supply-services website | [View project](https://github.com/EllowDigital/PraharshInfrastructure-IN) |
-| **SR³ ENT & Surgical Centre** | Clinic information and contact experience | [View project](https://github.com/EllowDigital/SR3CLINIC-IN) |
-| **Tent Decor Expo UP** | Event information and visitor experience | [View project](https://github.com/EllowDigital/tent-decor-expo-up) |
+Project scope and deployed features vary. See individual repositories for details.
 
-## How we approach engineering
+## Engineering approach
 
-- **Purpose before complexity.** Start with the user, the workflow and the outcome.
-- **Clarity and usability.** Make interfaces responsive, understandable and accessible.
-- **Security and privacy.** Keep credentials server-side, minimise sensitive data and verify access controls.
-- **Maintainability.** Prefer clear structure, useful documentation and focused changes.
-- **Reviewable delivery.** Work in small increments and use development branches and pull requests before release.
+**Purpose before complexity.** Clear user experiences, maintainable code, appropriate security controls and reviewable delivery through focused changes and pull requests.
 
-## Technology
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square)
 
-We select tools to fit the problem. Across our projects, the stack includes technologies such as React, TypeScript, Vite, React Native/Expo, Python, Flask, SQL databases and serverless hosting. Each repository's README and dependency files are the authoritative source for its actual stack.
+Each repository's dependencies and documentation define its actual stack.
 
-## Let's work together
+## Let's build something useful
 
-Have a website, application or workflow that needs building or improving?
-
-- **Website:** [ellowdigital.netlify.app](https://ellowdigital.netlify.app/)
-- **Email:** [ellowdigitalindia@gmail.com](mailto:ellowdigitalindia@gmail.com)
-- **Repositories:** [github.com/EllowDigital](https://github.com/EllowDigital?tab=repositories)
+[Website](https://ellowdigital.netlify.app/) · [Email](mailto:ellowdigitalindia@gmail.com) · [Organisation standards](https://github.com/EllowDigital/.github)
 
 ---
 
-<sub>Featured repositories are examples of public-facing work, not a blanket grant to reuse client code, names, brands, copy, images or other assets. Project-specific permissions and licenses apply. Public visibility alone does not grant reuse rights.</sub>
+<sub>Public visibility is not a blanket grant to reuse client code, branding, copy or assets. Project-specific permissions and licenses apply.</sub>
