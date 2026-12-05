@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://github.com/user-attachments/assets/fd520a2c-78b6-437f-814b-5c7bc633238c" alt="EllowDigital logo" width="112">
+<img src="https://github.com/user-attachments/assets/2a7d314f-b076-4d68-a435-faa57714aa90" alt="EllowDigital banner" width="376" height="112">
 
 # EllowDigital
 
@@ -56,7 +57,7 @@ Each repository's dependencies and documentation define its actual stack.
 
 ## Let's build something useful
 
-[Website](https://ellowdigital.netlify.app/) · [Email](mailto:ellowdigitalindia@gmail.com) · [Organisation standards](https://github.com/EllowDigital/.github)
+[Website](https://ellowdigital.netlify.app/) · [Upcoming site](https://ellowdigital.space/) · [Email](mailto:ellowdigitalindia@gmail.com) · [Organisation standards](https://github.com/EllowDigital/.github)
 
 ---
 
