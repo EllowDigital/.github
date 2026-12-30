@@ -1,52 +1,64 @@
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/fd520a2c-78b6-437f-814b-5c7bc633238c" alt="EllowDigital logo" width="112" />
-  <img src="https://github.com/user-attachments/assets/2a7d314f-b076-4d68-a435-faa57714aa90" alt="EllowDigital banner" width="376" height="112" />
-  <p><strong>Practical digital engineering for real-world work.</strong></p>
-  <p>We design, build, and maintain reliable software that helps businesses and communities operate smoothly.</p>
-  <p>
-    <a href="https://ellowdigital.netlify.app/">Website</a> ·
-    <a href="https://github.com/EllowDigital?tab=repositories">Repositories</a> ·
-    <a href="mailto:ellowdigitalindia@gmail.com">Contact</a> ·
-    <a href="https://github.com/devsarwan">Founder</a>
-  </p>
+
+<img src="https://github.com/user-attachments/assets/fd520a2c-78b6-437f-814b-5c7bc633238c" alt="EllowDigital logo" width="112">
+<img src="https://github.com/user-attachments/assets/2a7d314f-b076-4d68-a435-faa57714aa90" alt="EllowDigital banner" width="376" height="112">
+
+# EllowDigital
+
+**Thoughtful digital engineering for real-world work.**
+
+An independent digital engineering studio building practical software, responsive websites and dependable business workflows.
+
+[![Website](https://img.shields.io/badge/Website-EllowDigital-2563EB?style=for-the-badge)](https://ellowdigital.netlify.app/)
+[![Contact](https://img.shields.io/badge/Contact-Project%20Enquiries-0D9488?style=for-the-badge)](mailto:ellowdigitalindia@gmail.com)
+
+[Explore repositories](https://github.com/EllowDigital?tab=repositories) · [Founder profile](https://github.com/devsarwan)
+
 </div>
 
 ---
 
-## About EllowDigital
+## What we build
 
-EllowDigital is an independent software engineering studio building practical websites, applications, and operational tools. We prioritize solving real problems cleanly over adding unnecessary complexity.
+| Digital products | Business solutions |
+| :--- | :--- |
+| Responsive websites and web platforms | Workflow automation and operational tools |
+| Desktop and mobile applications | Dashboards, reports and document generation |
+| Event registration and visitor experiences | Data-backed integrations and ongoing maintenance |
 
-## What We Build
+## Selected public projects
 
-| Area | Scope |
-| --- | --- |
-| **Web platforms** | Responsive sites, product pages, dashboards, and SEO-ready foundations |
-| **Apps & tools** | User-focused web, mobile, and desktop interfaces |
-| **Workflows & automation** | Data entry, reporting, document generation, and internal utilities |
-| **Event tech** | Registration flows, digital passes, and QR check-in systems |
-| **Integrations & care** | Databases, third-party APIs, performance tuning, security, and maintenance |
+| Project | Focus |
+| :--- | :--- |
+| [TypeBlitz](https://github.com/EllowDigital/TypeBlitz) | Desktop typing speed and accuracy assessment |
+| [Vyaprix](https://github.com/EllowDigital/Vyaprix) | Desktop invoicing and business records |
+| [Study Space Pro](https://github.com/EllowDigital/StudySpace) | Offline-first academic planning |
+| [Ghatak Sports Academy India](https://github.com/EllowDigital/GSAI-IN) | Academy information and administration workflows |
+| [RGSK Technologies](https://github.com/EllowDigital/RGSK-IN) | Corporate web experience |
+| [Shivansh Tour & Travels](https://github.com/EllowDigital/ShivanshTourHub-IN) | Travel services and booking pathways |
+| [Praharsh Infrastructure](https://github.com/EllowDigital/PraharshInfrastructure-IN) | Infrastructure and supply-services website |
+| [SR³ ENT & Surgical Centre](https://github.com/EllowDigital/SR3CLINIC-IN) | Clinic information and contact experience |
+| [Tent Decor Expo UP](https://github.com/EllowDigital/tent-decor-expo-up) | Event information and visitor experience |
 
-## How We Work
+Project scope and deployed features vary. See individual repositories for details.
 
-- **Purpose first:** Anchor every build in user needs and clear outcomes.
-- **Clarity & usability:** Keep interfaces intuitive, responsive, and accessible.
-- **Security by design:** Keep secrets server-side, limit sensitive data, and enforce access controls.
-- **Clean maintainability:** Write structured code with clear docs and scoped changes.
-- **Incremental delivery:** Ship in small, reviewable steps via branches and pull requests.
+## Engineering approach
 
-## Tech Stack
+**Purpose before complexity.** Clear user experiences, maintainable code, appropriate security controls and reviewable delivery through focused changes and pull requests.
 
-We choose tools based on the problem. Common technologies across our work include **React**, **TypeScript**, **Vite**, **React Native / Expo**, **Python**, **Flask**, **SQL**, and **serverless hosting**. Refer to each repository's `README` and manifest files for exact stack details.
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square)
 
-## Get in Touch
+Each repository's dependencies and documentation define its actual stack.
 
-Need help building or improving a product or workflow?
+## Let's build something useful
 
-- **Website:** [coming soon!](https://ellowdigital.space/)
-- **Email:** [ellowdigitalindia@gmail.com](mailto:ellowdigitalindia@gmail.com)
-- **GitHub:** [github.com/EllowDigital](https://github.com/EllowDigital?tab=repositories)
+[Website](https://ellowdigital.netlify.app/) · [Upcoming site](https://ellowdigital.space/) · [Email](mailto:ellowdigitalindia@gmail.com) · [Organisation standards](https://github.com/EllowDigital/.github)
 
 ---
 
-<sub>Public repositories showcase our work and do not grant permission to reuse client code, branding, copy, or assets. Project-specific licenses and terms apply; public visibility alone does not confer reuse rights.</sub>
+<sub>Public visibility is not a blanket grant to reuse client code, branding, copy or assets. Project-specific permissions and licenses apply.</sub>
